@@ -1,0 +1,6 @@
+frontend/.git-embedded-backup/
+frontend/node_modules/
+backend/**/target/
+.idea/
+.vscode/
+.DS_Store
